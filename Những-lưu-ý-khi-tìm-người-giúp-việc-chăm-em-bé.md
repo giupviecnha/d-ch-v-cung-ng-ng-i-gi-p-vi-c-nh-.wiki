@@ -1,5 +1,5 @@
-Những lưu ý khi chọn người giúp việc trông trẻ
-Hiện nay có không ít những trung tâm cung cấp các dịch vụ tìm người giúp việc cho các hộ gia đình có nhu cầu. Ưu điểm của cách này là bạn có thể tìm người giúp việc trông trẻ tại tphcm bất kỳ lúc nào có nhu cầu. Ngoài ra nhiều trung tâm còn cho phép bạn được đổi người giúp việc nếu thấy không thích hợp (tất nhiên là đối với những yêu cầu hợp lý). Bạn có thể an toàn với cách tìm người này vì thường sẽ được bảo đảm bởi trung tâm (đối với những trung tâm uy tín). Vì tìm người qua trung tâm nên bạn sẽ phải mất một khoản phí dịch vụ.
+# Những lưu ý khi chọn người giúp việc trông trẻ
+Hiện nay có không ít những trung tâm cung cấp các dịch vụ tìm người giúp việc cho các hộ gia đình có nhu cầu. Ưu điểm của cách này là bạn có thể tìm người giúp việc trông trẻ tại tphcm bất kỳ lúc nào có nhu cầu. Ngoài ra nhiều trung tâm còn cho phép bạn được đổi người giúp việc nếu thấy không thích hợp (tất nhiên là đối với những yêu cầu hợp lý). Bạn có thể an toàn với cách tìm người này vì thường sẽ được bảo đảm bởi trung tâm (đối với những [trung tâm giúp việc uy tín](http://giupviecnhahcm.com)). Vì tìm người qua trung tâm nên bạn sẽ phải mất một khoản phí dịch vụ.
 
 
 Hình 2: Tìm người giúp việc qua trung tâm cũng là cách đơn giản và nhanh chóng tuy nhiên bạn sẽ chịu mất một khoản phí không nhỏ
@@ -10,4 +10,5 @@ Tìm người giúp việc trông trẻ tại tphcm có hai điều mà bạn c�
 
 Với uy tín là trung tâm người giúp việc hàng đầu hiện nay tại TPHCM luôn đáp ứng nhu cầu của khách hàng về mong muốn tìm người giúp việc chuyên nghiệp để quý khách hàng có thể dành nhiều thời gian cho gia đình, sự nghiệp và tận hưởng cuộc sống.
 
-Cũng để đáp ứng cho nhu cầu của các gia đình có em nhỏ, hiện nay chúng tôi cần tìm người giúp việc chăm em bé. Đến với chúng tôi, bạn hoàn toàn có thể yên tâm tìm được một công việc và mức lương ổn định cùng những quyền lợi tốt nhất. 
+Cũng để đáp ứng cho nhu cầu của các gia đình có em nhỏ, hiện nay chúng tôi cần tìm người giúp việc chăm em bé. Đến với chúng tôi, bạn hoàn toàn có thể yên tâm tìm được một công việc và mức lương ổn định cùng những quyền lợi tốt nhất.
+Nguồn: http://giupviecnhahcm.com/cham-soc-em-be/giup-viec-cham-em-be/tim-nguoi-giup-viec-trong-tre-tai-tphcm/ 
